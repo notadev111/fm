@@ -24,7 +24,6 @@ build/
 
 # Output files
 *.png
-*.wav
 
 # Jupyter
 .ipynb_checkpoints/
